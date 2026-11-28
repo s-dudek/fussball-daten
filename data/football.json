@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:32:16.330825+00:00",
+  "updated_at": "2026-11-28T21:16:38.309394+00:00",
   "matches": [
     {
       "home": "Levante",
@@ -25,8 +25,8 @@
       "home": "Real Betis",
       "away": "Rayo Vallecano",
       "date": "2026-11-28T13:00:00Z",
-      "status": "IN_PLAY",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:1",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/87.png"
@@ -35,8 +35,8 @@
       "home": "Leeds United",
       "away": "Coventry City",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:0",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/341.png",
       "awayCrest": "https://crests.football-data.org/1076.png"
@@ -45,8 +45,8 @@
       "home": "Man United",
       "away": "Brentford",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:4",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/402.png"
@@ -55,8 +55,8 @@
       "home": "Málaga",
       "away": "Athletic",
       "date": "2026-11-28T15:15:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:4",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/84.png",
       "awayCrest": "https://crests.football-data.org/77.png"
@@ -65,8 +65,8 @@
       "home": "Elche",
       "away": "Atleti",
       "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:3",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/285.png",
       "awayCrest": "https://crests.football-data.org/78.png"
@@ -75,8 +75,8 @@
       "home": "Ipswich Town",
       "away": "Aston Villa",
       "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:2",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/349.png",
       "awayCrest": "https://crests.football-data.org/58.png"
@@ -85,7 +85,7 @@
       "home": "Real Madrid",
       "away": "Alavés",
       "date": "2026-11-28T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "score": null,
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/86.png",
