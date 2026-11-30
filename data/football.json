@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:50:59.122125+00:00",
+  "updated_at": "2026-11-30T01:02:09.332726+00:00",
   "matches": [
-    {
-      "home": "Levante",
-      "away": "Santander",
-      "date": "2026-11-27T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1:3",
-      "competition": "Primera Division",
-      "homeCrest": "https://crests.football-data.org/88.png",
-      "awayCrest": "https://crests.football-data.org/5335.png"
-    },
-    {
-      "home": "Nottingham",
-      "away": "Chelsea",
-      "date": "2026-11-27T20:00:00Z",
-      "status": "FINISHED",
-      "score": "3:2",
-      "competition": "Premier League",
-      "homeCrest": "https://crests.football-data.org/351.png",
-      "awayCrest": "https://crests.football-data.org/61.png"
-    },
     {
       "home": "Real Betis",
       "away": "Rayo Vallecano",
@@ -35,8 +15,8 @@
       "home": "Leeds United",
       "away": "Coventry City",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:0",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/341.png",
       "awayCrest": "https://crests.football-data.org/1076.png"
@@ -45,8 +25,8 @@
       "home": "Man United",
       "away": "Brentford",
       "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:4",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/402.png"
@@ -75,8 +55,8 @@
       "home": "Ipswich Town",
       "away": "Aston Villa",
       "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:2",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/349.png",
       "awayCrest": "https://crests.football-data.org/58.png"
@@ -175,8 +155,8 @@
       "home": "Celta",
       "away": "Villarreal",
       "date": "2026-11-29T17:30:00Z",
-      "status": "IN_PLAY",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:2",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/558.png",
       "awayCrest": "https://crests.football-data.org/94.png"
@@ -185,8 +165,8 @@
       "home": "Real Sociedad",
       "away": "Sevilla FC",
       "date": "2026-11-29T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:4",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/92.png",
       "awayCrest": "https://crests.football-data.org/559.png"
@@ -310,6 +290,16 @@
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/81.png",
       "awayCrest": "https://crests.football-data.org/78.png"
+    },
+    {
+      "home": "Tottenham",
+      "away": "Fulham",
+      "date": "2026-12-03T20:00:00Z",
+      "status": "TIMED",
+      "score": null,
+      "competition": "Premier League",
+      "homeCrest": "https://crests.football-data.org/73.png",
+      "awayCrest": "https://crests.football-data.org/63.png"
     }
   ]
 }
