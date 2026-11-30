@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:55:23.543388+00:00",
+  "updated_at": "2026-11-30T23:05:01.272276+00:00",
   "matches": [
     {
       "home": "Real Betis",
@@ -175,8 +175,8 @@
       "home": "Espanyol",
       "away": "Getafe",
       "date": "2026-11-30T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:0",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/80.png",
       "awayCrest": "https://crests.football-data.org/82.png"
