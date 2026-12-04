@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:03:31.330805+00:00",
+  "updated_at": "2026-12-04T23:56:40.336503+00:00",
   "matches": [
     {
       "home": "Real Sociedad",
@@ -115,8 +115,8 @@
       "home": "Alavés",
       "away": "Espanyol",
       "date": "2026-12-04T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:2",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/263.png",
       "awayCrest": "https://crests.football-data.org/80.png"
