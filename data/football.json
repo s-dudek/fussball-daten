@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-03T12:26:53.685455+00:00",
+  "updated_at": "2026-12-04T08:07:23.840928+00:00",
   "matches": [
-    {
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "date": "2026-12-01T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:0",
-      "competition": "Premier League",
-      "homeCrest": "https://crests.football-data.org/1076.png",
-      "awayCrest": "https://crests.football-data.org/349.png"
-    },
     {
       "home": "Real Sociedad",
       "away": "Real Madrid",
@@ -115,8 +105,8 @@
       "home": "Tottenham",
       "away": "Fulham",
       "date": "2026-12-03T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:1",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/73.png",
       "awayCrest": "https://crests.football-data.org/63.png"
@@ -310,6 +300,16 @@
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/78.png",
       "awayCrest": "https://crests.football-data.org/90.png"
+    },
+    {
+      "home": "Sevilla FC",
+      "away": "Málaga",
+      "date": "2026-12-07T20:00:00Z",
+      "status": "TIMED",
+      "score": null,
+      "competition": "Primera Division",
+      "homeCrest": "https://crests.football-data.org/559.png",
+      "awayCrest": "https://crests.football-data.org/84.png"
     }
   ]
 }
