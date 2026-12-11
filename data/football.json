@@ -1,96 +1,6 @@
 {
-  "updated_at": "2026-12-10T11:00:05.943403+00:00",
+  "updated_at": "2026-12-11T04:17:27.127324+00:00",
   "matches": [
-    {
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "date": "2026-12-08T17:45:00Z",
-      "status": "FINISHED",
-      "score": "4:2",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/94.png",
-      "awayCrest": "https://crests.football-data.org/10233.png"
-    },
-    {
-      "home": "Viking",
-      "away": "Feyenoord",
-      "date": "2026-12-08T17:45:00Z",
-      "status": "FINISHED",
-      "score": "3:2",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/5720.png",
-      "awayCrest": "https://crests.football-data.org/675.png"
-    },
-    {
-      "home": "Barça",
-      "away": "Man City",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayCrest": "https://crests.football-data.org/65.png"
-    },
-    {
-      "home": "Aston Villa",
-      "away": "PSG",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/58.png",
-      "awayCrest": "https://crests.football-data.org/524.png"
-    },
-    {
-      "home": "Bayern",
-      "away": "Slavia Praha",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "3:5",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/5.png",
-      "awayCrest": "https://crests.football-data.org/930.png"
-    },
-    {
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/113.png",
-      "awayCrest": "https://crests.football-data.org/851.png"
-    },
-    {
-      "home": "Roma",
-      "away": "Sporting CP",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "0:0",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/100.png",
-      "awayCrest": "https://crests.football-data.org/498.png"
-    },
-    {
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/66.png",
-      "awayCrest": "https://crests.football-data.org/721.png"
-    },
-    {
-      "home": "PAE AEK",
-      "away": "Galatasaray",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "score": "3:3",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/1899.png",
-      "awayCrest": "https://crests.football-data.org/610.png"
-    },
     {
       "home": "Real Betis",
       "away": "Como 1907",
@@ -115,8 +25,8 @@
       "home": "Rayo Vallecano",
       "away": "Athletic",
       "date": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:5",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/87.png",
       "awayCrest": "https://crests.football-data.org/77.png"
@@ -370,6 +280,26 @@
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/86.png",
       "awayCrest": "https://crests.football-data.org/79.png"
+    },
+    {
+      "home": "Espanyol",
+      "away": "Celta",
+      "date": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "score": null,
+      "competition": "Primera Division",
+      "homeCrest": "https://crests.football-data.org/80.png",
+      "awayCrest": "https://crests.football-data.org/558.png"
+    },
+    {
+      "home": "Hull City",
+      "away": "Tottenham",
+      "date": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "score": null,
+      "competition": "Premier League",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/73.png"
     }
   ]
 }
