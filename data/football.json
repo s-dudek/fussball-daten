@@ -1,112 +1,12 @@
 {
-  "updated_at": "2026-12-11T21:02:58.617803+00:00",
+  "updated_at": "2026-12-12T11:11:49.790596+00:00",
   "matches": [
-    {
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "date": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
-      "score": "0:0",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/90.png",
-      "awayCrest": "https://crests.football-data.org/7397.png"
-    },
-    {
-      "home": "Sl. Bratislava",
-      "away": "Shaktar",
-      "date": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
-      "score": "0:3",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/7509.png",
-      "awayCrest": "https://crests.football-data.org/1887.png"
-    },
-    {
-      "home": "Rayo Vallecano",
-      "away": "Athletic",
-      "date": "2026-12-09T19:00:00Z",
-      "status": "FINISHED",
-      "score": "0:5",
-      "competition": "Primera Division",
-      "homeCrest": "https://crests.football-data.org/87.png",
-      "awayCrest": "https://crests.football-data.org/77.png"
-    },
-    {
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:4",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/57.png",
-      "awayCrest": "https://crests.football-data.org/86.png"
-    },
-    {
-      "home": "Dortmund",
-      "away": "Inter",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/4.png",
-      "awayCrest": "https://crests.football-data.org/108.png"
-    },
-    {
-      "home": "PSV",
-      "away": "Atleti",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/674.png",
-      "awayCrest": "https://crests.football-data.org/78.png"
-    },
-    {
-      "home": "Liverpool",
-      "away": "Porto",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "1:2",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/64.png",
-      "awayCrest": "https://crests.football-data.org/503.png"
-    },
-    {
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "4:0",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/546.png",
-      "awayCrest": "https://crests.football-data.org/5721.png"
-    },
-    {
-      "home": "LASK",
-      "away": "Fenerbahçe",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "2:2",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/2016.png",
-      "awayCrest": "https://crests.football-data.org/613.png"
-    },
-    {
-      "home": "Stuttgart",
-      "away": "Lille",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "score": "0:1",
-      "competition": "UEFA Champions League",
-      "homeCrest": "https://crests.football-data.org/10.png",
-      "awayCrest": "https://crests.football-data.org/521.png"
-    },
     {
       "home": "Elche",
       "away": "Sevilla FC",
       "date": "2026-12-11T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:0",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/285.png",
       "awayCrest": "https://crests.football-data.org/559.png"
