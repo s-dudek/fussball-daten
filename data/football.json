@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:11:49.790596+00:00",
+  "updated_at": "2026-12-13T02:59:08.650910+00:00",
   "matches": [
     {
       "home": "Elche",
@@ -15,8 +15,8 @@
       "home": "Levante",
       "away": "Alavés",
       "date": "2026-12-12T13:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:3",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/88.png",
       "awayCrest": "https://crests.football-data.org/263.png"
@@ -55,8 +55,8 @@
       "home": "Villarreal",
       "away": "Rayo Vallecano",
       "date": "2026-12-12T15:15:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:0",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/94.png",
       "awayCrest": "https://crests.football-data.org/87.png"
@@ -65,8 +65,8 @@
       "home": "Málaga",
       "away": "Barça",
       "date": "2026-12-12T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:6",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/84.png",
       "awayCrest": "https://crests.football-data.org/81.png"
@@ -85,8 +85,8 @@
       "home": "Real Betis",
       "away": "Santander",
       "date": "2026-12-12T20:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:1",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/5335.png"
