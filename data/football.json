@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:11:46.459274+00:00",
+  "updated_at": "2026-12-20T20:08:05.739594+00:00",
   "matches": [
     {
       "home": "Brentford",
@@ -135,8 +135,8 @@
       "home": "Celta",
       "away": "Atleti",
       "date": "2026-12-20T15:15:00Z",
-      "status": "IN_PLAY",
-      "score": null,
+      "status": "FINISHED",
+      "score": "0:2",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/558.png",
       "awayCrest": "https://crests.football-data.org/78.png"
@@ -145,8 +145,8 @@
       "home": "Arsenal",
       "away": "Man United",
       "date": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:2",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/57.png",
       "awayCrest": "https://crests.football-data.org/66.png"
@@ -155,8 +155,8 @@
       "home": "Getafe",
       "away": "Levante",
       "date": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:0",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/82.png",
       "awayCrest": "https://crests.football-data.org/88.png"
@@ -165,8 +165,8 @@
       "home": "Alavés",
       "away": "Elche",
       "date": "2026-12-20T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:0",
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/263.png",
       "awayCrest": "https://crests.football-data.org/285.png"
@@ -175,7 +175,7 @@
       "home": "Deportivo",
       "away": "Real Madrid",
       "date": "2026-12-20T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "score": null,
       "competition": "Primera Division",
       "homeCrest": "https://crests.football-data.org/560.png",
