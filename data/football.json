@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20T00:23:35.353121+00:00",
+  "updated_at": "2026-12-20T05:36:07.895537+00:00",
   "matches": [
     {
       "home": "Brentford",
       "away": "Newcastle",
       "date": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:4",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/402.png",
       "awayCrest": "https://crests.football-data.org/67.png"
@@ -25,8 +25,8 @@
       "home": "Leeds United",
       "away": "Fulham",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "3:0",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/341.png",
       "awayCrest": "https://crests.football-data.org/63.png"
@@ -35,8 +35,8 @@
       "home": "Man City",
       "away": "Hull City",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:1",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/65.png",
       "awayCrest": "https://crests.football-data.org/322.png"
@@ -45,8 +45,8 @@
       "home": "Bournemouth",
       "away": "Coventry City",
       "date": "2026-12-19T15:00:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:1",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/bournemouth.png",
       "awayCrest": "https://crests.football-data.org/1076.png"
@@ -75,8 +75,8 @@
       "home": "Liverpool",
       "away": "Tottenham",
       "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED",
-      "score": null,
+      "status": "FINISHED",
+      "score": "2:1",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/64.png",
       "awayCrest": "https://crests.football-data.org/73.png"
