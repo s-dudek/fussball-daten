@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:05:57.278281+00:00",
+  "updated_at": "2026-12-27T15:24:11.057091+00:00",
   "matches": [
     {
       "home": "Aston Villa",
@@ -75,7 +75,7 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "date": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "score": null,
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/1076.png",
