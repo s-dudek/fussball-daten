@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:58:45.716257+00:00",
+  "updated_at": "2026-12-27T23:36:27.084894+00:00",
   "matches": [
     {
       "home": "Aston Villa",
@@ -95,8 +95,8 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "date": "2026-12-27T19:00:00Z",
-      "status": "IN_PLAY",
-      "score": null,
+      "status": "FINISHED",
+      "score": "1:1",
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/354.png",
       "awayCrest": "https://crests.football-data.org/57.png"
