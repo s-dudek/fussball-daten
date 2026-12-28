@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:36:27.084894+00:00",
+  "updated_at": "2026-12-28T03:16:07.063827+00:00",
   "matches": [
     {
       "home": "Aston Villa",
@@ -75,8 +75,8 @@
       "home": "Coventry City",
       "away": "Chelsea",
       "date": "2026-12-27T14:00:00Z",
-      "status": "FINISHED",
-      "score": "1:3",
+      "status": "TIMED",
+      "score": null,
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/1076.png",
       "awayCrest": "https://crests.football-data.org/61.png"
@@ -85,8 +85,8 @@
       "home": "Man United",
       "away": "Nottingham",
       "date": "2026-12-27T16:30:00Z",
-      "status": "FINISHED",
-      "score": "2:0",
+      "status": "TIMED",
+      "score": null,
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/351.png"
@@ -95,8 +95,8 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "date": "2026-12-27T19:00:00Z",
-      "status": "FINISHED",
-      "score": "1:1",
+      "status": "TIMED",
+      "score": null,
       "competition": "Premier League",
       "homeCrest": "https://crests.football-data.org/354.png",
       "awayCrest": "https://crests.football-data.org/57.png"
